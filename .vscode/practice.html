@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>web design</title>
+    <style>
+        .container{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+            .grid{
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                align-items: center;
+                justify-content: center;
+                justify-items: center;
+                gap: 20px;
+               
+
+                
+            }
+        
+            .grid > div{
+                background-color: black;
+                color:blue;
+                display: grid;
+                align-items: center;
+                border-radius: 20px;
+                padding: 40px;
+            }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="grid">
+        <div class="class">1</div>
+        <div class="class">2</div>
+        <div class="class">3</div>
+        <div class="class">4</div>
+        <div class="class">5</div>
+        <div class="class">6</div>
+    </div>
+    </div>
+    
+    
+</body>
+
+</html>
